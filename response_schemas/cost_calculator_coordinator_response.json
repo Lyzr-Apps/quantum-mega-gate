@@ -1,0 +1,38 @@
+{
+  "agent_name": "Cost Calculator Coordinator",
+  "agent_id": "6943c5934f5531c6f3c73bd4",
+  "agent_purpose": "Coordinate cost calculation workflow - analyze problem statement, determine optimal Lyzr agent infrastructure, calculate detailed pricing breakdown, and aggregate results into comprehensive cost report",
+  "description": "Manager agent that orchestrates architecture analysis and cost computation",
+  "response_schema": {
+    "status": "string (success|error)",
+    "result": {
+      "response": "string",
+      "action_taken": "string (optional)",
+      "data": "object (optional, any structured data)",
+      "suggestions": [
+        "string (optional)"
+      ]
+    },
+    "metadata": {
+      "agent_name": "string",
+      "timestamp": "string (ISO)"
+    }
+  },
+  "example_response": {
+    "status": "success",
+    "result": {
+      "response": "I've completed the task you requested",
+      "action_taken": "Processed the input and generated output",
+      "data": {
+        "key": "value"
+      },
+      "suggestions": [
+        "You might also want to try X"
+      ]
+    },
+    "metadata": {
+      "agent_name": "Cost Calculator Coordinator",
+      "timestamp": "2025-01-15T10:30:00Z"
+    }
+  }
+}
